@@ -8,8 +8,8 @@
     <a href="https://davipsss.netlify.app" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
     </a>
-    <a href="https://heartyxpunk.itch.io/shattered-mine" target="_blank">
-      <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/>
+    <a href="https://davi-psss.itch.io/shattered-mine-3d" target="_blank">
+      <img src="https://img.shields.io/badge/Play%20Shattered%20Mine%203D-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Shattered Mine 3D on itch.io"/>
     </a>
     <a href="https://www.linkedin.com/in/davipsss/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -18,6 +18,11 @@
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </p>
+  <br>
+  <a href="https://davi-psss.itch.io/shattered-mine-3d" target="_blank">
+    <img src="assets/shattered-mine-3d.gif" alt="Shattered Mine 3D Gameplay Preview" width="720" />
+  </a>
+  <p><sub>🎮 <b>Shattered Mine 3D</b> — click the preview to play in your browser on itch.io!</sub></p>
 </div>
 
 <br>
@@ -45,8 +50,9 @@
 
 ## ⭐ Featured Projects
 
+- ⛏️ **[Shattered Mine 3D](https://davi-psss.itch.io/shattered-mine-3d)** — 3D tower defense on rails playable right in your browser (Unity 6 + Blender + WebGL).
 - 🤖 **[gamedev-agent-skills](https://github.com/Da6-Dev/gamedev-agent-skills)** — 87 curated Godot 4 & Blender AI agent skills + 8-phase `AGENTS.md` protocol with a 3D reference prototype.
-- ⛏️ **[shattered-mine](https://github.com/Da6-Dev/shattered-mine)** — Tower defense on rails built for GMTK Game Jam 2025 ([play on itch.io](https://heartyxpunk.itch.io/shattered-mine)), currently evolving into *Shattered Miner 3D*.
+- 🕹️ **[shattered-mine](https://github.com/Da6-Dev/shattered-mine)** — Original 2D version built for GMTK Game Jam 2025 ([play on itch.io](https://heartyxpunk.itch.io/shattered-mine)).
 - 🍃 **[verdelab-3d](https://github.com/Da6-Dev/verdelab-3d)** — Interactive 3D product landing page concept with React, Tailwind CSS, and Three.js ([live demo](https://da6-dev.github.io/verdelab-3d/)).
 - 🏨 **[roomflow](https://github.com/Da6-Dev/roomflow)** — Hotel and guesthouse reservation/guest management system in PHP MVC + MySQL ([frontend demo](https://da6-dev.github.io/roomflow/)).
 - 🌐 **[davi-portfolio](https://github.com/Da6-Dev/davi-portfolio)** — Dynamic multilingual portfolio ([live demo](https://davipsss.netlify.app)).
