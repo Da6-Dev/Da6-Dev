@@ -31,11 +31,11 @@
 
 ## ⭐ Featured Projects
 
-- ⛏️ **[Shattered Mine (GMTK 2025)](https://github.com/Da6-Dev/GMTK-2025)** — Tower defense on rails built for GMTK Game Jam 2025 ([play on itch.io](https://heartyxpunk.itch.io/shattered-mine)), currently evolving into *Shattered Miner 3D*.
+- ⛏️ **[shattered-mine](https://github.com/Da6-Dev/shattered-mine)** — Tower defense on rails built for GMTK Game Jam 2025 ([play on itch.io](https://heartyxpunk.itch.io/shattered-mine)), currently evolving into *Shattered Miner 3D*.
 - 🤖 **[gamedev-agent-skills](https://github.com/Da6-Dev/gamedev-agent-skills)** — 87 curated Godot 4 + Blender skills and an 8-phase `AGENTS.md` workflow with a 3D reference prototype.
-- 🏨 **[RoomFlow](https://github.com/Da6-Dev/RoomFlow)** — Hotel and guesthouse reservation/guest management system built in PHP MVC + MySQL.
-- 🍃 **[verdelab-3d](https://github.com/Da6-Dev/verdelab-3d)** — Interactive 3D product landing page concept with React, Tailwind CSS, and Three.js (procedural canvas label).
-- 🌐 **[Dav.I-Portifolio](https://github.com/Da6-Dev/Dav.I-Portifolio)** — Dynamic multilingual portfolio ([live demo](https://davipsss.netlify.app)).
+- 🏨 **[roomflow](https://github.com/Da6-Dev/roomflow)** — Hotel and guesthouse reservation/guest management system built in PHP MVC + MySQL ([frontend demo](https://da6-dev.github.io/roomflow/)).
+- 🍃 **[verdelab-3d](https://github.com/Da6-Dev/verdelab-3d)** — Interactive 3D product landing page concept with React, Tailwind CSS, and Three.js ([live demo](https://da6-dev.github.io/verdelab-3d/)).
+- 🌐 **[davi-portfolio](https://github.com/Da6-Dev/davi-portfolio)** — Dynamic multilingual portfolio ([live demo](https://davipsss.netlify.app)).
 
 ---
 
