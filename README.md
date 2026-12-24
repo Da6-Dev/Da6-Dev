@@ -145,7 +145,7 @@
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Da6-Dev/itafood-case-study">
-        <img src="https://raw.githubusercontent.com/Da6-Dev/itafood-case-study/main/cover.png?v=2" alt="ItaFood Case Study" width="100%" />
+        <img src="https://raw.githubusercontent.com/Da6-Dev/itafood-case-study/main/cover.png?v=3" alt="ItaFood Case Study" width="100%" />
       </a>
       <br/>
       <b>🍔 ItaFood — Architecture Case Study</b><br/>
