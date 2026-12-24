@@ -116,7 +116,7 @@
   <tr valign="top">
     <td width="50%" align="center">
       <a href="https://github.com/Da6-Dev/verdelab-3d">
-        <img src="https://raw.githubusercontent.com/Da6-Dev/verdelab-3d/main/cover.png" alt="VerdeLab 3D Cover" width="100%" />
+        <img src="https://raw.githubusercontent.com/Da6-Dev/verdelab-3d/main/cover.png?v=2" alt="VerdeLab 3D Cover" width="100%" />
       </a>
       <br/>
       <b>🍃 VerdeLab 3D</b><br/>
@@ -125,7 +125,7 @@
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Da6-Dev/davi-portfolio">
-        <img src="https://raw.githubusercontent.com/Da6-Dev/davi-portfolio/master/cover.png" alt="davi-portfolio Cover" width="100%" />
+        <img src="https://raw.githubusercontent.com/Da6-Dev/davi-portfolio/master/cover.png?v=2" alt="davi-portfolio Cover" width="100%" />
       </a>
       <br/>
       <b>🌐 davi-portfolio</b><br/>
@@ -136,7 +136,7 @@
   <tr valign="top">
     <td width="50%" align="center">
       <a href="https://github.com/Da6-Dev/roomflow">
-        <img src="https://raw.githubusercontent.com/Da6-Dev/roomflow/main/cover.png" alt="RoomFlow Cover" width="100%" />
+        <img src="https://raw.githubusercontent.com/Da6-Dev/roomflow/main/cover.png?v=2" alt="RoomFlow Cover" width="100%" />
       </a>
       <br/>
       <b>🏨 RoomFlow</b><br/>
@@ -145,7 +145,7 @@
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/Da6-Dev/itafood-case-study">
-        <img src="https://raw.githubusercontent.com/Da6-Dev/itafood-case-study/main/cover.png" alt="ItaFood Case Study" width="100%" />
+        <img src="https://raw.githubusercontent.com/Da6-Dev/itafood-case-study/main/cover.png?v=2" alt="ItaFood Case Study" width="100%" />
       </a>
       <br/>
       <b>🍔 ItaFood — Architecture Case Study</b><br/>
