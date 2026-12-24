@@ -4,6 +4,20 @@
   <p>
     Building web applications, game systems, and AI-assisted development workflows — blending math, engineering, and creativity.
   </p>
+  <p>
+    <a href="https://davipsss.netlify.app" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+    </a>
+    <a href="https://heartyxpunk.itch.io/shattered-mine" target="_blank">
+      <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/>
+    </a>
+    <a href="https://www.linkedin.com/in/davipsss/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:davipassos213@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+  </p>
 </div>
 
 <br>
@@ -31,11 +45,20 @@
 
 ## ⭐ Featured Projects
 
+- 🤖 **[gamedev-agent-skills](https://github.com/Da6-Dev/gamedev-agent-skills)** — 87 curated Godot 4 & Blender AI agent skills + 8-phase `AGENTS.md` protocol with a 3D reference prototype.
 - ⛏️ **[shattered-mine](https://github.com/Da6-Dev/shattered-mine)** — Tower defense on rails built for GMTK Game Jam 2025 ([play on itch.io](https://heartyxpunk.itch.io/shattered-mine)), currently evolving into *Shattered Miner 3D*.
-- 🤖 **[gamedev-agent-skills](https://github.com/Da6-Dev/gamedev-agent-skills)** — 87 curated Godot 4 + Blender skills and an 8-phase `AGENTS.md` workflow with a 3D reference prototype.
-- 🏨 **[roomflow](https://github.com/Da6-Dev/roomflow)** — Hotel and guesthouse reservation/guest management system built in PHP MVC + MySQL ([frontend demo](https://da6-dev.github.io/roomflow/)).
 - 🍃 **[verdelab-3d](https://github.com/Da6-Dev/verdelab-3d)** — Interactive 3D product landing page concept with React, Tailwind CSS, and Three.js ([live demo](https://da6-dev.github.io/verdelab-3d/)).
+- 🏨 **[roomflow](https://github.com/Da6-Dev/roomflow)** — Hotel and guesthouse reservation/guest management system in PHP MVC + MySQL ([frontend demo](https://da6-dev.github.io/roomflow/)).
 - 🌐 **[davi-portfolio](https://github.com/Da6-Dev/davi-portfolio)** — Dynamic multilingual portfolio ([live demo](https://davipsss.netlify.app)).
+
+---
+
+## 📊 GitHub Overview
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Da6-Dev&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Da6-Dev&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
+</div>
 
 ---
 
@@ -45,18 +68,5 @@
 ---
 
 <div align="center">
-  <h2>📫 Let's Connect!</h2>
-  <p>
-    <a href="https://www.linkedin.com/in/davipsss/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://www.instagram.com/davi_psss/" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-    </a>
-    <a href="mailto:davipassos213@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
-  <br>
   <p><i>✨ “Always ready to learn something new and do my best, one step at a time.” ✨</i></p>
 </div>
