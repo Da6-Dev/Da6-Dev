@@ -62,11 +62,6 @@
 
 ---
 
-## 🎯 Initiatives
-- 🚀 **[DEV-U](https://dev-unifei.github.io)** — Game development extension project at UNIFEI.
-
----
-
 <div align="center">
   <p><i>✨ “Always ready to learn something new and do my best, one step at a time.” ✨</i></p>
 </div>
