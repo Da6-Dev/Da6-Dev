@@ -1,0 +1,58 @@
+name: Validate Portfolio Repos
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check portfolio-tagged public repos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - << 'EOF'
+          import json, subprocess, sys
+
+          raw = subprocess.check_output([
+              "gh", "api", "users/Da6-Dev/repos?per_page=100"
+          ]).decode()
+          repos = [r for r in json.loads(raw) if "portfolio" in (r.get("topics") or [])]
+          errors = []
+          for r in repos:
+              name = r["name"]
+              branch = r["default_branch"]
+              # Check cover.png
+              cp = subprocess.run(
+                  ["gh", "api", f"repos/Da6-Dev/{name}/contents/cover.png?ref={branch}"],
+                  stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+              )
+              if cp.returncode != 0:
+                  errors.append(f"{name}: missing cover.png")
+              # Check description.json
+              dj = subprocess.run(
+                  ["gh", "api", f"repos/Da6-Dev/{name}/contents/description.json?ref={branch}",
+                   "-H", "Accept: application/vnd.github.raw"],
+                  capture_output=True, text=True
+              )
+              if dj.returncode != 0:
+                  errors.append(f"{name}: missing description.json")
+              else:
+                  try:
+                      data = json.loads(dj.stdout)
+                      for k in ("pt", "en"):
+                          if not data.get(k):
+                              errors.append(f"{name}: description.json missing '{k}'")
+                  except Exception as e:
+                      errors.append(f"{name}: invalid description.json ({e})")
+              print(f"Checked {name} ({branch})")
+
+          if errors:
+              print("Validation errors:")
+              for e in errors:
+                  print(" -", e)
+              sys.exit(1)
+          print(f"All {len(repos)} portfolio repos are valid!")
+          EOF
