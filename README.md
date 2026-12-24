@@ -18,11 +18,6 @@
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </p>
-  <br>
-  <a href="https://davi-psss.itch.io/shattered-mine-3d" target="_blank">
-    <img src="assets/shattered-mine-3d.gif" alt="Shattered Mine 3D Gameplay Preview" width="720" />
-  </a>
-  <p><sub>🎮 <b>Shattered Mine 3D</b> — click the preview to play in your browser on itch.io!</sub></p>
 </div>
 
 <br>
