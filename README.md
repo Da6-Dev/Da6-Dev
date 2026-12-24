@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2563EB,100:7C3AED&height=170&section=header&text=Davi%20Passos&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20Game%20Developer%20%7C%20Math%20%40%20UNIFEI&descAlignY=62&descSize=18" width="100%" alt="Davi Passos Banner" />
+<img src="assets/banner.svg" width="100%" alt="Davi Passos — Full-Stack & Game Developer" />
 
 <p>
   Building production web platforms, 3D game systems, and AI-assisted development workflows — blending mathematics, engineering, and design.
