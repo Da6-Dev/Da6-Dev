@@ -28,6 +28,26 @@
 
 ---
 
+## 👋 About Me
+
+I'm a Full-Stack & Game Developer from Minas Gerais, Brazil, building web platforms, games, and AI-assisted tools for local businesses.
+
+- 🪖 Currently serving in the Brazilian Army
+- ⚡ Incoming Electrical Engineering student at UNIFEI
+- 🎓 Completed a 1.5-year technical course at SENAI in August 2025
+- 🌐 Currently focused on building websites and digital tools for local businesses
+
+<details>
+<summary>📜 My journey so far</summary>
+
+- **2025** — Started a Mathematics Teaching degree (Licenciatura em Matemática) at UNIFEI and completed the first semester before changing paths.
+- **August 2025** — Completed a 1.5-year technical course at SENAI.
+- **2026** — Approved for Electrical Engineering and currently serving in the Brazilian Army.
+
+</details>
+
+---
+
 ## 🔥 Currently Building
 
 - 🍔 **[ItaFood (Case Study)](https://github.com/Da6-Dev/itafood-case-study)** — Multi-tenant Delivery SaaS platform with *Walled Garden* storefronts, real-time KDS via WebSocket, free GPS tracking (Leaflet + OSRM + Redis), Pix online checkout with HMAC webhooks & BullMQ expiration ([live platform](https://itafooddelivery.com.br)).
